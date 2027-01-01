@@ -1,0 +1,13 @@
+# Generated 3D exports & previews
+*.stl
+*.3mf
+*.png
+!images/*.jpg
+!images/*.png
+
+# Local media & scratch files
+media_studio/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
