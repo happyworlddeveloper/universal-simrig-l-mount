@@ -1,3 +1,21 @@
+<div align="center">
+
+# 💖 Universal SimRig & Extrusion L-Mount Generator
+**Free • Pure Native OpenSCAD • 100% Local-First • Zero Supports**
+
+[![Download .SCAD](https://img.shields.io/badge/Download-.SCAD_Offline-FF00FF?style=for-the-badge&logo=openscad&logoColor=white)](https://github.com/happyworlddeveloper/universal-simrig-l-mount/releases/latest)
+[![MakerWorld](https://img.shields.io/badge/Customize_Online-MakerWorld-00E5FF?style=for-the-badge&logoColor=0D0D12)](https://makerworld.com/en/models/3841748-universal-simrig-extrusion-l-mount-generator#profileId-4438255)
+[![Verified Presets](https://img.shields.io/badge/15_Verified-Presets-FF69B4?style=for-the-badge)](docs/PRESETS_REFERENCE.md)
+[![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-0D0D12?style=for-the-badge)](LICENSE)
+
+*We don't track; we empower — **Mission: Developing a happy world 💖***
+
+<br/>
+
+<img src="images/cover_web.jpg" alt="Happy World Developer Universal SimRig L-Mount" width="88%" />
+
+</div>
+
 # Universal SimRig & Extrusion L-Mount Generator
 
 ![Universal SimRig L-Mount Hero](images/cover_web.jpg)
@@ -72,3 +90,15 @@ In the meantime, you can print it today using **Custom / Universal** mode in Tab
 
 Released under **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0)](LICENSE)**.
 Free to download, customize, print, and share non-commercially with credit to **Happy World Developer**. Commercial resale of the source code or printed brackets requires prior permission (`contact@happyworlddeveloper.com`).
+
+---
+
+<div align="center">
+
+### Made with 💖 by [Happy World Developer](https://www.happyworlddeveloper.com)
+*Joyful, privacy-first, local-first software & free 3D-printable tools.*
+
+[![Website](https://img.shields.io/badge/Website-happyworlddeveloper.com-FF00FF?style=flat-square)](https://www.happyworlddeveloper.com)
+[![Contact](https://img.shields.io/badge/Contact-contact@happyworlddeveloper.com-FF69B4?style=flat-square)](mailto:contact@happyworlddeveloper.com)
+
+</div>
