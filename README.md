@@ -18,8 +18,6 @@
 
 # Universal SimRig & Extrusion L-Mount Generator
 
-![Universal SimRig L-Mount Hero](images/cover_web.jpg)
-
 A rock-solid, **100% support-free**, zero-90°-corner parametric L-bracket generator for **4040, 4080, and 40120 aluminium extrusion** sim rigs, flight cockpits, and workstations — written in **100% pure native OpenSCAD** with **zero external libraries**.
 
 Built by **[Happy World Developer](https://www.happyworlddeveloper.com)** following a strict **Local-First** philosophy: customize in the browser on MakerWorld, or download the standalone `.scad` file and generate mounts **100% offline forever**.
